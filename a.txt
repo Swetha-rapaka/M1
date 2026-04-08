@@ -1,2 +1,3 @@
 hi
 Good afternoon
+This is GIT class
